@@ -11,6 +11,7 @@ export const ROUTES = {
     TRAVEL_EXPLORE: '/travel/explore-gwalior',
     // Single source of truth for author submission instructions (submission + camera-ready)
     PAPER_SUBMISSION: '/call-for-papers/paper-submission',
+    KEYNOTES: '/keynotes',
     COMMITTEE: '/committee',
     CONTACT: '/contact',
 };
@@ -21,6 +22,7 @@ export const NAV_ITEMS = [
     { label: 'About', path: ROUTES.ABOUT },
     { label: 'Paper Submission', path: ROUTES.PAPER_SUBMISSION },
     { label: 'Registration', path: ROUTES.REGISTRATION },
+    { label: 'Keynotes', path: ROUTES.KEYNOTES },
     { label: 'Committee', path: ROUTES.COMMITTEE },
     { label: 'Contact Us', path: ROUTES.CONTACT },
 ];

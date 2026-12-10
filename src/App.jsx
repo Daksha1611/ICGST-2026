@@ -5,6 +5,7 @@ import AboutPage from './pages/AboutPage';
 import TracksPage from './pages/TracksPage';
 import RegistrationPage from './pages/RegistrationPage';
 import CommitteePage from './pages/CommitteePage';
+import KeynotesPage from './pages/KeynotesPage';
 import ContactPage from './pages/ContactPage';
 import TravelVisaPage from './pages/TravelVisaPage';
 import VenueDirectionsPage from './pages/VenueDirectionsPage';
@@ -36,6 +37,7 @@ export default function App() {
           <Route path={ROUTES.TRAVEL_VISA} element={<TravelVisaPage />} />
           <Route path={ROUTES.TRAVEL_VENUE} element={<VenueDirectionsPage />} />
           <Route path={ROUTES.TRAVEL_EXPLORE} element={<ExploreGwaliorPage />} />
+          <Route path={ROUTES.KEYNOTES} element={<KeynotesPage />} />
           <Route path={ROUTES.COMMITTEE} element={<CommitteePage />} />
           <Route path={ROUTES.CONTACT} element={<ContactPage />} />
         </Route>
